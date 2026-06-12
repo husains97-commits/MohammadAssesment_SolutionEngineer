@@ -1,0 +1,6 @@
+<RunSettings>
+  <NUnit>
+    <!-- Number of worker threads for parallel execution -->
+    <NumberOfTestWorkers>2</NumberOfTestWorkers>
+  </NUnit>
+</RunSettings>
