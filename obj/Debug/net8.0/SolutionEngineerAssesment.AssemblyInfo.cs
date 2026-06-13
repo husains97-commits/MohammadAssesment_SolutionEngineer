@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolutionEngineerAssesment")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+785adf66fb43b7d850b791225d8133075886a3e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolutionEngineerAssesment")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolutionEngineerAssesment")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

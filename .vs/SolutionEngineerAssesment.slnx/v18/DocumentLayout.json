@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Repo\\MohammadAssesment_SolutionEngineer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D14A765-2495-8FB7-C713-0B98CE85CD45}|SolutionEngineerAssesment.csproj|e:\\repo\\mohammadassesment_solutionengineer\\drivers\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D14A765-2495-8FB7-C713-0B98CE85CD45}|SolutionEngineerAssesment.csproj|solutionrelative:drivers\\webdriverfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebDriverFactory.cs",
+              "DocumentMoniker": "E:\\Repo\\MohammadAssesment_SolutionEngineer\\Drivers\\WebDriverFactory.cs",
+              "RelativeDocumentMoniker": "Drivers\\WebDriverFactory.cs",
+              "ToolTip": "E:\\Repo\\MohammadAssesment_SolutionEngineer\\Drivers\\WebDriverFactory.cs",
+              "RelativeToolTip": "Drivers\\WebDriverFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:34:56.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
