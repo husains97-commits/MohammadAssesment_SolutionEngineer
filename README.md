@@ -1,6 +1,16 @@
 ﻿# MohammadAssesment
 # Solution Engineer Assessment - Selenium NUnit Test Project (.NET 8)
+# LambdaTest Cloud Integration
 
+This project has been updated to run Selenium tests on the **LambdaTest cloud grid** instead of a local browser.  
+LambdaTest provides cross-browser testing on 3000+ browsers and operating systems.
+
+## Setup
+
+ **Get Credentials**
+   - Sign up at [LambdaTest](https://www.lambdatest.com).
+   - Copy your **Username** and **Access Key** from the dashboard.
+  
 This project is a **UI test automation framework** built with:
 - [.NET 8](https://dotnet.microsoft.com/)
 - [NUnit](https://nunit.org/) for test execution
